@@ -30,8 +30,8 @@ def test_invalid_ip():
 
 # Тести для Person
 def test_valid_person():
-    p = Person(id=10, name="Ivan Soroka", addr="Lviv")
-    assert p.name == "Ivan Soroka"
+    p = Person(id=10, name="Ivan ", addr="Lviv")
+    assert p.name == "Ivan "
 
 def test_short_name():
     with pytest.raises(ValidationError):
